@@ -1,0 +1,8 @@
+{
+  "total": 30,
+  "baseline_correct": 3,
+  "tot_correct": 5,
+  "baseline_accuracy": 0.1,
+  "tot_accuracy": 0.16666666666666666,
+  "delta_accuracy": 0.06666666666666667
+}

@@ -1,0 +1,53 @@
+[
+  {
+    "puzzle": [
+      4,
+      4,
+      4,
+      4
+    ],
+    "success": true,
+    "solution": {
+      "numbers": [
+        24.0
+      ],
+      "trajectory": [
+        "4.0 + 4.0 = 8.0",
+        "4.0 * 4.0 = 16.0",
+        "16.0 + 8.0 = 24.0"
+      ]
+    },
+    "elapsed_sec": 60.46786308288574
+  },
+  {
+    "puzzle": [
+      8,
+      8,
+      3,
+      3
+    ],
+    "success": false,
+    "solution": null,
+    "elapsed_sec": 94.32885241508484
+  },
+  {
+    "puzzle": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "success": true,
+    "solution": {
+      "numbers": [
+        24.0
+      ],
+      "trajectory": [
+        "1.0 + 2.0 = 3.0",
+        "3.0 + 3.0 = 6.0",
+        "4.0 * 6.0 = 24.0"
+      ]
+    },
+    "elapsed_sec": 72.82236886024475
+  }
+]

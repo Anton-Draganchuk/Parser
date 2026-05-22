@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools >= 61.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tree-of-thoughts-qwen"
+version = "0.1.0"
+description = "Tree of Thoughts runner adapted for direct Qwen inference with Transformers"
+readme = "README.md"
+requires-python = ">= 3.10"
+authors = [{ name = "Shunyu Yao" }]
+license = { text = "MIT License" }
+keywords = ["tree-search", "large-language-models", "llm", "prompting", "tree-of-thoughts", "qwen", "transformers"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    'Intended Audience :: Science/Research',
+    'Topic :: Scientific/Engineering :: Artificial Intelligence',
+]
+dynamic=["dependencies"]
+
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["src"]  # list of folders that contain the packages (["."] by default)
+
+[tool.setuptools.package-data]
+tot = [
+    "data/24/*.csv",
+    "data/crosswords/*.json",
+    "data/text/*.txt",
+]
+
+[project.urls]
+Homepage = "https://github.com/princeton-nlp/tree-of-thought-llm"

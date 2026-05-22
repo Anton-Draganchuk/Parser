@@ -1,0 +1,38 @@
+Signed consecutive subsequence
+==============================
+
+Problem:
+Determine the maximal length L of a sequence a_1, ..., a_L of positive integers satisfying both properties:
+1. every term in the sequence is less than or equal to 2^2023;
+2. there does not exist a consecutive subsequence a_i, a_{i+1}, ..., a_j with a choice of signs s_i, ..., s_j in {1, -1} for which s_i a_i + s_{i+1} a_{i+1} + ... + s_j a_j = 0.
+
+Best score: 8.049999999999999
+Final answer: 2024
+
+Trajectory:
+
+Step 1:
+Explore the case where the sequence consists only of powers of 2, i.e., \(a_i = 2^{b_i}\) for some integers \(b_i\), and analyze whether this sequence can meet the required conditions, potentially leading to insights about the maximal length \(L\).
+
+Step 2:
+Consider a sequence where each element is chosen to be the largest possible value, \(2^{2023}\). Evaluate how many such elements can be included in the sequence before violating the second condition. This will provide insight into the upper limit imposed by the maximum value constraint.
+
+Step 3:
+Analyze the case when the sequence includes distinct powers of 2 up to \(2^{2023}\). Determine the maximum number of such terms that can be included without allowing any non-empty subset with alternating signs to sum to zero. This could help establish a lower bound for \(L\).
+
+Step 4:
+Consider constructing a sequence using distinct powers of 2, specifically \(2^0, 2^1, \ldots, 2^{2023}\). Examine if this sequence can meet the second condition by analyzing all possible sums of subsequence with alternating signs, noting that the sums of distinct powers of 2 are unique and never cancel out to zero. This exploration could lead to establishing a potential maximal length based on the properties of binary representation.
+
+Step 5:
+Investigate the properties of sums of subsequences with alternating signs for sequences composed of distinct powers of 2 up to \(2^{2023}\). Specifically, prove that no such sum equals zero by leveraging the uniqueness of binary representations and the inherent structure of sums of distinct powers of 2.
+
+Final response:
+To solve the problem, we start by considering a sequence of distinct powers of 2, specifically \(a_1 = 2^0, a_2 = 2^1, \ldots, a_k = 2^{k-1}\). We need to ensure that no subsequence of this sequence, with any combination of signs, sums to zero.
+
+Each term in the sequence is a distinct power of 2, meaning each term contributes uniquely to the binary representation of any sum formed from these terms. Therefore, any sum of a subsequence with signs \(s_i \in \{1, -1\}\) will have a unique binary representation, ensuring that no such sum can be zero unless the subsequence itself is empty.
+
+Since the highest term in our sequence is \(2^{k-1}\) and it must be less than or equal to \(2^{2023}\), the maximum value of \(k-1\) is 2023, making \(k = 2024\).
+
+Thus, the maximal length \(L\) of the sequence that meets the given conditions is 2024.
+
+ANSWER: 2024
